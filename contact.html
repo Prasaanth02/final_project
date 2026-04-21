@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Contact Us — Annai AC Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="fixed-bg"></div>
+
+    <header class="header" id="siteHeader">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/icons/logo.jpg" alt="Annai AC Works logo">
+        <div class="brand-name">
+          <span class="brand-name-main">Annai AC Works</span>
+          <span class="brand-name-sub">Madurai's Trusted Service</span>
+        </div>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation" id="navMenu">
+        <a href="index.html" class="nav-link" data-target="home">Home</a>
+        <a href="index.html#about" class="nav-link" data-target="about">About</a>
+        <a href="index.html#services" class="nav-link" data-target="services">Services</a>
+        <a href="gallery.html" class="nav-link" data-target="gallery">Gallery</a>
+        <a href="reviews.html" class="nav-link" data-target="reviews">Reviews</a>
+        <a href="contact.html" class="nav-link active" data-target="contact">Contact</a>
+      </nav>
+      <a href="contact.html" class="nav-cta">Book Now</a>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" id="mobileMenuBtn">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container" id="main-content">
+
+    <!-- Contact Info Cards -->
+    <section class="section glass-section contact-page-section">
+      <h1 class="section-title text-center">Contact Us</h1>
+      <p class="text-center text-muted mb-40">Get in touch with our team for all your air conditioning needs. We are here to help and ready to respond quickly.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info-card animate-up">
+          <div class="contact-icon-row">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="contact-icon call-icon" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <h3 class="contact-card-title">Call Us</h3>
+          </div>
+          <p>+91 98421 70448<br>+91 98421 75448</p>
+        </div>
+
+        <div class="contact-info-card animate-up">
+          <div class="contact-icon-row">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="contact-icon whatsapp-icon" stroke="currentColor" stroke-width="2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <h3 class="contact-card-title whatsapp-color">WhatsApp</h3>
+          </div>
+          <p>+91 98421 70448</p>
+        </div>
+
+        <div class="contact-info-card animate-up">
+          <div class="contact-icon-row">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="contact-icon email-icon" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <h3 class="contact-card-title email-color">Email</h3>
+          </div>
+          <p>info@annaiac.com</p>
+        </div>
+
+        <div class="contact-info-card animate-up">
+          <div class="contact-icon-row">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="contact-icon office-icon" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <h3 class="contact-card-title office-color">Our Office</h3>
+          </div>
+          <p>Annai Air Condition<br>D.No: 36A, Vivekananda Nagar,<br>Surveyor Colony, Madurai – 625007</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form — Submits to Google Sheets -->
+    <section class="section">
+      <div class="contact-form-section animate-up">
+        <h3>Send Us a Message</h3>
+        <p class="text-center text-muted" style="margin-bottom: 24px;">Fill in the form below and we will get back to you as soon as possible.</p>
+        <form id="contactForm" novalidate>
+          <input
+            class="form-input"
+            type="text"
+            name="name"
+            id="cf-name"
+            placeholder="Your Full Name"
+            required
+            autocomplete="name"
+          >
+          <input
+            class="form-input"
+            type="tel"
+            name="phone"
+            id="cf-phone"
+            placeholder="Your Phone Number (10 digits)"
+            pattern="[6-9][0-9]{9}"
+            maxlength="10"
+            title="Please enter a valid 10-digit Indian mobile number"
+            required
+            autocomplete="tel"
+          >
+          <input
+            class="form-input"
+            type="email"
+            name="email"
+            id="cf-email"
+            placeholder="Your Email Address (optional)"
+            autocomplete="email"
+          >
+          <select class="form-input" name="service" id="cf-service" required>
+            <option value="">Select the Service You Need</option>
+            <option value="AC Installation">AC Installation</option>
+            <option value="AC Repair">AC Repair</option>
+            <option value="Maintenance">Maintenance &amp; Servicing</option>
+            <option value="Gas Refilling">Gas Refilling</option>
+            <option value="Deep Cleaning">Deep Cleaning &amp; Sanitisation</option>
+            <option value="Other">Other / General Enquiry</option>
+          </select>
+          <textarea
+            class="form-input"
+            name="message"
+            id="cf-message"
+            rows="4"
+            placeholder="Describe your issue or requirement (optional)"
+          ></textarea>
+          <button type="submit" class="btn-primary w-full" id="contactSubmitBtn">Send Message</button>
+          <div class="form-success-msg" id="formSuccessMsg">
+            ✓ Thank you! Your message has been received. We will contact you shortly.
+          </div>
+          <div class="form-error-msg" id="formErrorMsg">
+            Something went wrong. Please try calling us directly at +91 98421 70448.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <h3>Get in Touch</h3>
+        <div class="contact-info">
+          <p><strong>Phone:</strong><br>+91 98421 70448<br>+91 98421 75448</p>
+          <p><strong>Office:</strong><br>Annai Air Condition<br>D.No: 36A, Vivekananda Nagar,<br>Surveyor Colony, Madurai – 625007</p>
+        </div>
+        <div class="social-links">
+          <a href="https://wa.me/919842170448" target="_blank" rel="noopener noreferrer" class="social-icon whatsapp" title="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/></svg>
+          </a>
+          <a href="https://instagram.com/annaiac" target="_blank" rel="noopener noreferrer" class="social-icon instagram" title="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://facebook.com/annaiac" target="_blank" rel="noopener noreferrer" class="social-icon facebook" title="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Why Choose Us</h3>
+        <ul class="footer-list">
+          <li>10+ Years of Service Experience</li>
+          <li>Expert &amp; Certified Technicians</li>
+          <li>Genuine Spare Parts Only</li>
+          <li>Same-Day Service Available</li>
+          <li>24/7 Phone &amp; Emergency Support</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

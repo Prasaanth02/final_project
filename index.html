@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Annai AC Works — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="fixed-bg"></div>
+
+    <header class="header" id="siteHeader">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/icons/logo.jpg" alt="Annai AC Works logo">
+        <div class="brand-name">
+          <span class="brand-name-main">Annai AC Works</span>
+          <span class="brand-name-sub">Madurai's Trusted Service</span>
+        </div>
+      </a>
+      <nav class="navlinks" aria-label="Main navigation" id="navMenu">
+        <a href="index.html" class="nav-link active" data-target="home">Home</a>
+        <a href="index.html#about" class="nav-link" data-target="about">About</a>
+        <a href="index.html#services" class="nav-link" data-target="services">Services</a>
+        <a href="gallery.html" class="nav-link" data-target="gallery">Gallery</a>
+        <a href="reviews.html" class="nav-link" data-target="reviews">Reviews</a>
+        <a href="contact.html" class="nav-link" data-target="contact">Contact</a>
+      </nav>
+      <a href="contact.html" class="nav-cta">Book Now</a>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" id="mobileMenuBtn">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container" id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero glass-section hero-typography section-spy" id="home">
+      <div class="hero-content animate-left">
+        <h1>Annai Air Conditioner</h1>
+        <p class="hero-description">Professional AC installation, repair, and maintenance services for homes and businesses across Madurai. Expert technicians, reliable solutions, and guaranteed comfort all year round.</p>
+      </div>
+      <div class="hero-form-card animate-right">
+        <h3>Quick Booking — Free Phone Diagnosis</h3>
+        <form id="quickBook">
+          <input class="form-input" type="text" name="name" placeholder="Your Name" required>
+          <input class="form-input" type="tel" name="phone" placeholder="Your Phone Number" pattern="[6-9][0-9]{9}" maxlength="10" title="Please enter a valid 10-digit mobile number" required>
+          <select class="form-input" name="service" required>
+            <option value="">Select a Service</option>
+            <option value="installation">AC Installation</option>
+            <option value="repair">AC Repair</option>
+            <option value="maintenance">Maintenance</option>
+            <option value="gas-refill">Gas Refilling</option>
+          </select>
+          <div class="form-buttons">
+            <button class="btn-book" type="submit">Book Now</button>
+            <button class="btn-reset" type="reset">Reset</button>
+          </div>
+        </form>
+      </div>
+      <p class="hero-tagline">Fast, Reliable AC Service — Quick Fixes. Long-Lasting Cooling.</p>
+    </section>
+
+    <!-- Info Section -->
+    <section class="section">
+      <div class="info-grid">
+        <div class="info-item animate-up">
+          <h4>Working Hours</h4>
+          <p>Mon – Sat: 9:00 AM – 7:00 PM<br>Sunday: Emergency calls only</p>
+        </div>
+        <div class="info-item animate-up">
+          <h4>Inspection Charges</h4>
+          <p>Starting at ₹399<br>Includes phone diagnosis &amp; on-site quote</p>
+        </div>
+        <div class="info-item animate-up">
+          <h4>Contact</h4>
+          <p>Call: +91 98421 70448<br>Call: +91 98421 75448</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section glass-section section-spy" id="about">
+      <h2 class="section-title">About Us</h2>
+      <div class="about-container">
+        <div class="about-content animate-left">
+          <h3>Annai Air Conditioner</h3>
+          <p>Annai Air Conditioner is a trusted provider of air conditioning installation, servicing, and maintenance solutions for residential and commercial properties. We focus on delivering reliable cooling, professional workmanship, and long-lasting performance tailored to each customer's needs.</p>
+          <p>With experienced technicians and a strong commitment to quality, we handle everything from new AC installations and gas refilling to deep cleaning, repairs, and annual maintenance contracts. Every service is carried out using industry-standard tools, proper safety guidelines, and genuine spare parts.</p>
+          <p>Our goal is straightforward: to ensure comfort, energy efficiency, and complete peace of mind for our customers through dependable and transparent service.</p>
+        </div>
+        <div class="about-image animate-right">
+          <img src="assets/images/img1.jpg" alt="Annai AC Works professional service" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section about-section services-section glass-section section-spy" id="services">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="about-container">
+        <div class="about-content animate-left">
+          <h3>Trusted Local Expertise</h3>
+          <p>With over a decade of experience serving Madurai, we deliver transparent pricing, prompt service, and lasting solutions. Our certified technicians ensure your comfort with reliable workmanship and genuine parts.</p>
+          <p>We understand the local climate challenges and provide customised cooling solutions that perform efficiently in Tamil Nadu's demanding weather conditions. Our commitment to quality service has made us the preferred choice for thousands of satisfied customers across Madurai.</p>
+          <p>From emergency repairs to scheduled preventive maintenance, we are available when you need us most — with upfront pricing and no hidden charges, ever.</p>
+        </div>
+        <div class="about-image animate-right">
+          <img src="assets/images/img 2.webp" alt="Professional AC service in Madurai" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section class="section about-section services-section glass-section">
+      <h2 class="section-title">Who We Are</h2>
+      <div class="about-container">
+        <div class="about-content animate-left">
+          <h3>Madurai's Premier AC Service Provider</h3>
+          <p>Annai Air Conditioner is Madurai's trusted AC service provider, committed to excellence in every installation and repair. Our skilled technicians prioritise customer satisfaction through professional service and dependable solutions for homes and businesses of all sizes.</p>
+          <p>Founded with a vision to provide reliable cooling solutions, we have grown from a small local business into Madurai's most trusted AC service company. Our team of certified professionals brings years of hands-on experience and technical expertise to every job.</p>
+          <p>We believe in building long-term relationships with our customers through honest communication, quality workmanship, and exceptional after-service support.</p>
+        </div>
+        <div class="about-image animate-right">
+          <img src="assets/images/img 3.jpg" alt="Annai AC Works team" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Offered Section -->
+    <section class="section about-section services-section glass-section">
+      <h2 class="section-title">Services We Offer</h2>
+      <div class="about-container">
+        <div class="about-content animate-left">
+          <h3>Complete AC Solutions</h3>
+          <p>From new installations to emergency repairs, we provide comprehensive air conditioning services designed to keep your space comfortable throughout the year.</p>
+          <ul class="features-list">
+            <li>Professional AC Installation &amp; Setup</li>
+            <li>Expert Repair &amp; Troubleshooting</li>
+            <li>Preventive Maintenance Programmes</li>
+            <li>Performance Inspection &amp; Optimisation</li>
+            <li>Gas Refilling &amp; Leak Detection</li>
+            <li>Deep Cleaning &amp; Sanitisation</li>
+          </ul>
+          <p>All services are backed by warranty coverage and our commitment to using only genuine parts and industry-standard tools.</p>
+        </div>
+        <div class="about-image animate-right">
+          <img src="assets/images/img 4.jpg" alt="AC services offered by Annai AC Works" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Preview Section -->
+    <section class="section gallery-section glass-section section-spy" id="gallery">
+      <h2 class="section-title text-center">Work We've Done</h2>
+      <div class="marquee-wrapper animate-left">
+        <div class="marquee-track">
+          <div class="marquee-content">
+            <img class="gallery-thumb" src="assets/images/img1.jpg" alt="Gallery 1">
+            <img class="gallery-thumb" src="assets/images/img 2.webp" alt="Gallery 2">
+            <img class="gallery-thumb" src="assets/images/img 3.jpg" alt="Gallery 3">
+            <img class="gallery-thumb" src="assets/images/img 4.jpg" alt="Gallery 4">
+            <img class="gallery-thumb" src="assets/images/img1.jpg" alt="Gallery 5">
+            <img class="gallery-thumb" src="assets/images/img 2.webp" alt="Gallery 6">
+          </div>
+          <div class="marquee-content" aria-hidden="true">
+            <img class="gallery-thumb" src="assets/images/img1.jpg" alt="Gallery 1">
+            <img class="gallery-thumb" src="assets/images/img 2.webp" alt="Gallery 2">
+            <img class="gallery-thumb" src="assets/images/img 3.jpg" alt="Gallery 3">
+            <img class="gallery-thumb" src="assets/images/img 4.jpg" alt="Gallery 4">
+            <img class="gallery-thumb" src="assets/images/img1.jpg" alt="Gallery 5">
+            <img class="gallery-thumb" src="assets/images/img 2.webp" alt="Gallery 6">
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-20 animate-right">
+        <a class="btn btn-ghost" href="gallery.html">See More</a>
+      </div>
+    </section>
+
+    <!-- Reviews Preview Section -->
+    <section class="section reviews-section glass-section section-spy" id="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title" class="section-title text-center">Testimonials</h2>
+      <div class="reviews-container">
+        <div class="marquee-wrapper animate-left">
+          <div class="marquee-track">
+            <div class="marquee-content">
+              <div class="review-card">
+                <div class="review-avatar">R</div>
+                <div class="review-content">
+                  <strong>Rajesh Kumar</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Excellent service! Fixed my AC in no time.</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">P</div>
+                <div class="review-content">
+                  <strong>Priya Sharma</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Best AC service in Madurai. Quick response!</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">M</div>
+                <div class="review-content">
+                  <strong>Muthu Vel</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Highly recommended! Perfect installation work.</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">S</div>
+                <div class="review-content">
+                  <strong>Santhosh Raj</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Great work! Very satisfied with the service.</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">A</div>
+                <div class="review-content">
+                  <strong>Anitha Devi</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Professional team and very affordable pricing.</p>
+                </div>
+              </div>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+              <div class="review-card">
+                <div class="review-avatar">R</div>
+                <div class="review-content">
+                  <strong>Rajesh Kumar</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Excellent service! Fixed my AC in no time.</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">P</div>
+                <div class="review-content">
+                  <strong>Priya Sharma</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Best AC service in Madurai. Quick response!</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">M</div>
+                <div class="review-content">
+                  <strong>Muthu Vel</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Highly recommended! Perfect installation work.</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">S</div>
+                <div class="review-content">
+                  <strong>Santhosh Raj</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Great work! Very satisfied with the service.</p>
+                </div>
+              </div>
+              <div class="review-card">
+                <div class="review-avatar">A</div>
+                <div class="review-content">
+                  <strong>Anitha Devi</strong>
+                  <div class="stars">★★★★★</div>
+                  <p>Professional team and very affordable pricing.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-24 animate-right">
+          <a class="btn btn-primary" href="reviews.html">Add a Review</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands & Reputation Section -->
+    <section class="section brands-reputation-section glass-section">
+      <h2 class="section-title text-center">Our Brand Partnership &amp; Reputation</h2>
+      <div class="brands-reputation-container">
+        <div class="brands-column animate-left">
+          <h3>Authorised Partner</h3>
+          <p>We are a proud authorised service partner of Mitsubishi, ensuring genuine parts, certified servicing, and manufacturer-backed quality in every job we undertake.</p>
+          <div class="brands-grid">
+            <img src="assets/icons/mitsubishi.png" alt="Mitsubishi AC — Authorised Partner" class="brand-logo">
+          </div>
+        </div>
+        <div class="reputation-column animate-right">
+          <h3>Our Reputation</h3>
+          <p>Our reputation is built on trust, consistent performance, and an unwavering commitment to delivering excellence in every service we provide.</p>
+          <div class="reputation-stats">
+            <div class="stat-item">
+              <div class="stat-number">1000+</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">10+</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Emergency Service</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Satisfaction Rate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <h3>Get in Touch</h3>
+        <div class="contact-info">
+          <p><strong>Phone:</strong><br>+91 98421 70448<br>+91 98421 75448</p>
+          <p><strong>Office:</strong><br>Annai Air Condition<br>D.No: 36A, Vivekananda Nagar,<br>Surveyor Colony, Madurai – 625007</p>
+        </div>
+        <div class="social-links">
+          <a href="https://wa.me/919842170448" target="_blank" rel="noopener noreferrer" class="social-icon whatsapp" title="WhatsApp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/></svg>
+          </a>
+          <a href="https://instagram.com/annaiac" target="_blank" rel="noopener noreferrer" class="social-icon instagram" title="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://facebook.com/annaiac" target="_blank" rel="noopener noreferrer" class="social-icon facebook" title="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Why Choose Us</h3>
+        <ul class="footer-list">
+          <li>10+ Years of Service Experience</li>
+          <li>Expert &amp; Certified Technicians</li>
+          <li>Genuine Spare Parts Only</li>
+          <li>Same-Day Service Available</li>
+          <li>24/7 Phone &amp; Emergency Support</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Contact Action -->
+  <div class="floating-contact">
+    <div class="contact-options" id="contactOptions">
+      <a href="https://wa.me/919842170448" class="contact-option whatsapp-bg" title="WhatsApp us">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.488"/></svg>
+      </a>
+      <a href="tel:+919842170448" class="contact-option call-bg" title="Call us">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      </a>
+    </div>
+    <button class="main-contact-btn btn-primary" id="mainContactToggleBtn" aria-label="Toggle contact options">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    </button>
+  </div>
+
+</body>
+</html>

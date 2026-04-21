@@ -1,0 +1,14 @@
+{
+  "name": "annai-air-conditioner",
+  "version": "1.0.0",
+  "description": "Annai Air Conditioner - MPA Layout",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:3000": "set PORT=3000 && node server.js",
+    "start:5000": "set PORT=5000 && node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
